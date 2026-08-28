@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Wanderly | Discover Your World</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">✈</span>
+            <span>Wanderly</span>
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html" class="active">
+                Home
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="contact.html">
+                Contact Us
+            </a>
+
+        </nav>
+
+
+        <!-- Search -->
+
+        <div class="search-container">
+
+            <div class="search-input-wrapper">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search destinations..."
+                >
+
+            </div>
+
+            <button
+                id="searchBtn"
+                class="search-btn"
+            >
+                Search
+            </button>
+
+            <button
+                id="clearBtn"
+                class="clear-btn"
+            >
+                Clear
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    ✨ YOUR JOURNEY STARTS HERE
+                </div>
+
+                <h1>
+                    Discover
+                    <span>Beautiful</span>
+                    Places
+                </h1>
+
+                <p>
+                    Explore breathtaking destinations, discover
+                    fascinating cultures and create unforgettable
+                    memories around the world.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#recommendations"
+                        class="primary-btn"
+                    >
+                        Explore Destinations
+                        <span>→</span>
+                    </a>
+
+                    <a
+                        href="about.html"
+                        class="secondary-btn"
+                    >
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Floating stats -->
+
+            <div class="hero-stats">
+
+                <div class="stat">
+
+                    <strong>50+</strong>
+
+                    <span>Destinations</span>
+
+                </div>
+
+                <div class="stat">
+
+                    <strong>20+</strong>
+
+                    <span>Countries</span>
+
+                </div>
+
+                <div class="stat">
+
+                    <strong>10K+</strong>
+
+                    <span>Travelers</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Social links -->
+
+            <div class="social-links">
+
+                <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    title="Facebook"
+                >
+                    f
+                </a>
+
+                <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    title="Instagram"
+                >
+                    ◎
+                </a>
+
+                <a
+                    href="https://www.twitter.com/"
+                    target="_blank"
+                    title="Twitter"
+                >
+                    𝕏
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             INTRODUCTION
+        ========================== -->
+
+        <section class="intro-section">
+
+            <div class="section-label">
+                EXPLORE • EXPERIENCE • ENJOY
+            </div>
+
+            <h2>
+                Your Next Adventure
+                <span>Awaits</span>
+            </h2>
+
+            <p>
+                From peaceful beaches and ancient temples to
+                vibrant countries filled with culture and history,
+                Wanderly helps you discover places worth visiting.
+                Search for your next destination and let your
+                journey begin.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             SEARCH RESULTS
+        ========================== -->
+
+        <section
+            id="recommendations"
+            class="recommendations-section"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        TRAVEL INSPIRATION
+                    </span>
+
+                    <h2 id="recommendationTitle">
+                        Explore Our Recommendations
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="recommendationResults"
+                class="recommendation-container"
+            >
+
+                <!-- Search results appear here -->
+
+                <div class="welcome-card">
+
+                    <div class="welcome-icon">
+                        🌍
+                    </div>
+
+                    <h3>
+                        Where would you like to go?
+                    </h3>
+
+                    <p>
+                        Search for <strong>beach</strong>,
+                        <strong>temple</strong>,
+                        <strong>Japan</strong>,
+                        <strong>France</strong>,
+                        or <strong>Indonesia</strong>.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CALL TO ACTION
+        ========================== -->
+
+        <section class="cta-section">
+
+            <div class="cta-content">
+
+                <span class="section-label">
+                    READY TO EXPLORE?
+                </span>
+
+                <h2>
+                    The World Is
+                    <span>Waiting For You</span>
+                </h2>
+
+                <p>
+                    Pack your bags and start creating stories
+                    that you'll remember forever.
+                </p>
+
+                <a
+                    href="contact.html"
+                    class="primary-btn"
+                >
+                    Plan My Trip →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">✈</span>
+                    <span>Wanderly</span>
+                </a>
+
+                <p>
+                    Discover places. Create memories.
+                    Explore the world.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact Us
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Explore</h4>
+
+                <a href="#recommendations">
+                    Destinations
+                </a>
+
+                <a href="#recommendations">
+                    Beaches
+                </a>
+
+                <a href="#recommendations">
+                    Temples
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Wanderly. All Rights Reserved.
+            </p>
+
+            <p>
+                Made for Travel Lovers ✈️
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+
+</html>

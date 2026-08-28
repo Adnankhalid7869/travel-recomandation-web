@@ -1,0 +1,71 @@
+{
+    "travelRecommendations": [
+
+        {
+            "name": "Bali Beach",
+            "type": "beach",
+            "country": "Indonesia",
+            "description": "Bali is famous for its tropical beaches, crystal-clear waters, beautiful sunsets and relaxing atmosphere.",
+            "images": [
+                "images/beach1.jpg",
+                "images/beach2.jpg"
+            ]
+        },
+
+        {
+            "name": "Maldives Beach",
+            "type": "beach",
+            "country": "Maldives",
+            "description": "The Maldives is a tropical paradise known for white sandy beaches, turquoise water and stunning island resorts.",
+            "images": [
+                "images/beach1.jpg",
+                "images/beach2.jpg"
+            ]
+        },
+
+        {
+            "name": "Angkor Wat",
+            "type": "temple",
+            "country": "Cambodia",
+            "description": "Angkor Wat is an incredible ancient temple complex and one of the world's most famous historical landmarks.",
+            "images": [
+                "images/temple1.jpg",
+                "images/temple2.jpg"
+            ]
+        },
+
+        {
+            "name": "Kyoto Temples",
+            "type": "temple",
+            "country": "Japan",
+            "description": "Kyoto is home to beautiful traditional temples, peaceful gardens and remarkable Japanese architecture.",
+            "images": [
+                "images/temple1.jpg",
+                "images/temple2.jpg"
+            ]
+        },
+
+        {
+            "name": "Japan",
+            "type": "country",
+            "country": "Japan",
+            "description": "Japan combines ancient traditions, modern cities, beautiful landscapes, delicious food and fascinating culture.",
+            "images": [
+                "images/japan1.jpg",
+                "images/japan2.jpg"
+            ]
+        },
+
+        {
+            "name": "France",
+            "type": "country",
+            "country": "France",
+            "description": "France is famous for its art, history, architecture, cuisine, romantic cities and beautiful countryside.",
+            "images": [
+                "images/japan1.jpg",
+                "images/japan2.jpg"
+            ]
+        }
+
+    ]
+}
